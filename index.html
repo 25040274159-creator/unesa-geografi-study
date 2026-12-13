@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="E-modul interaktif Geografi kelas XI berdasarkan buku Bambang Utoyo.">
+  <title>GEONESA STUDY | E-Modul Geografi</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#beranda"><img class="brand-logo" src="assets/logo-unesa.png" alt="Logo Universitas Negeri Surabaya"><span>GEONESA STUDY <small>GEOGRAFI KELAS XI</small></span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">☰</button>
+  <nav id="mainNav"><a href="#beranda">Beranda</a><a href="#perjalanan">Peta Belajar</a><a href="#daftar-bab">Daftar Bab</a><a href="#capaian">Capaian</a><a href="#literasi">Ruang Literasi</a><a href="#penyusun">Tim Penyusun</a></nav>
+</header>
+<main>
+<section class="hero" id="beranda">
+  <div class="hero-copy">
+    <span class="eyebrow">E-MODUL DIGITAL • KURIKULUM 2013</span>
+    <h1>Membaca bumi,<br><em>menjelajah ruang.</em></h1>
+    <p>Jelajahi materi Geografi kelas XI melalui bacaan ringkas, aktivitas, video pembelajaran, dan kuis interaktif.</p>
+    <div class="hero-actions"><a class="btn primary" href="#daftar-bab">Mulai belajar <span>↗</span></a><a class="text-link" href="#tentang">Kenali modul ini</a></div>
+    <div class="hero-meta"><span>✦ 4 Bab utama</span><span>✦ Kuis interaktif</span><span>✦ Progres belajar</span></div>
+  </div>
+  <div class="hero-art map-sheet" aria-label="Panel bergaya lembar peta topografi">
+    <div class="map-sheet-head"><span>PETA TOPOGRAFI</span><span>LEMBAR 01 / XI</span></div>
+    <div class="map-drawing">
+      <svg viewBox="0 0 520 340" role="img" aria-label="Garis kontur topografi dekoratif">
+        <path d="M-20 80 C45 20 105 28 142 75 S220 132 260 83 S350 10 400 55 S485 115 550 55" />
+        <path d="M-25 105 C35 48 105 53 133 94 S222 155 270 108 S355 38 405 79 S485 140 550 83" />
+        <path d="M-20 133 C35 82 98 78 125 116 S220 180 280 137 S360 65 415 105 S490 165 550 112" />
+        <path d="M-15 165 C40 115 88 109 120 144 S215 208 285 168 S370 94 420 135 S490 193 550 143" />
+        <path d="M-20 205 C35 158 88 145 125 178 S210 238 290 200 S370 130 425 169 S490 225 550 180" />
+        <path d="M-15 245 C35 201 90 185 132 215 S215 275 295 238 S380 170 430 208 S490 262 550 220" />
+        <path d="M25 305 C75 260 120 240 158 264 S235 315 310 280 S390 220 450 250 S510 290 550 270" />
+        <path d="M160 45 C205 15 260 28 278 62 S290 115 255 133 S185 132 166 105 S135 67 160 45Z" />
+        <path d="M180 58 C212 37 250 45 262 68 S267 101 245 114 S201 115 185 96 S163 73 180 58Z" />
+        <path d="M202 70 C220 58 242 61 248 77 S244 98 228 102 S197 91 202 70Z" />
+      </svg>
+      <div class="map-crosshair">⊕ <span>7° 32′ LS<br>112° 43′ BT</span></div>
+      <div class="north-arrow"><b>N</b><span>▲</span></div>
+      <div class="map-scale"><span>0</span><i></i><span>5 km</span></div>
+      <div class="map-caption"><b>MEMBACA BENTANG BUMI</b><small>Kontur • Koordinat • Skala</small></div>
+    </div>
+    <div class="map-sheet-foot"><span>GEONESA STUDY XI</span><span>ILMU • RUANG • LINGKUNGAN</span></div>
+  </div>
+</section>
+<section class="section intro-strip">
+  <div><span class="eyebrow">RUANG BELAJAR</span><h2>Belajar geografi dengan cara yang lebih aktif.</h2></div>
+  <p>Materi disusun mengikuti empat bab buku sumber. Setiap bab dilengkapi tujuan belajar, uraian konsep, aktivitas kontekstual, rangkuman, dan latihan.</p>
+</section>
+
+<section class="section journey-section" id="perjalanan">
+  <div class="section-heading"><div><span class="eyebrow">NAVIGASI PEMBELAJARAN</span><h2>Peta perjalanan belajar</h2></div><span class="muted">Temukan topik yang ingin kamu jelajahi</span></div>
+  <div class="journey-intro"><p>Mulai dari memahami kehidupan di bumi, mengenali dinamika penduduk, mempelajari potensi sumber daya alam, hingga menelaah hubungan manusia dengan lingkungan.</p>
+    <div class="search-wrap"><span>⌕</span><input id="topicSearch" type="search" placeholder="Cari topik atau kata kunci, misalnya: biosfer, migrasi, SDA..." aria-label="Cari topik atau kata kunci"><button id="clearSearch" type="button">Hapus</button></div>
+    <div id="searchResults" class="search-results" aria-live="polite"><span class="muted small">Coba kata kunci: biosfer • fauna • migrasi • piramida penduduk • sumber daya alam • pelestarian</span></div>
+  </div>
+  <div class="journey-map">
+    <a href="bab1.html" class="journey-node"><span class="node-no">01</span><span><b>Flora dan Fauna</b><small>Biosfer dan persebaran makhluk hidup</small></span><i>↗</i></a>
+    <div class="journey-line"></div>
+    <a href="bab2.html" class="journey-node"><span class="node-no">02</span><span><b>Dinamika Kependudukan</b><small>Antroposfer dan aspek kependudukan</small></span><i>↗</i></a>
+    <div class="journey-line"></div>
+    <a href="bab3.html" class="journey-node"><span class="node-no">03</span><span><b>Sumber Daya Alam</b><small>Potensi, jenis, dan pemanfaatan SDA</small></span><i>↗</i></a>
+    <div class="journey-line"></div>
+    <a href="bab4.html" class="journey-node"><span class="node-no">04</span><span><b>Lingkungan Hidup</b><small>Pelestarian dan pembangunan berkelanjutan</small></span><i>↗</i></a>
+  </div>
+</section>
+<section class="section" id="daftar-bab">
+  <div class="section-heading"><div><span class="eyebrow">JELAJAHI MATERI</span><h2>Empat bab Geografi</h2></div><span class="muted">Kelas XI • Program IPS</span></div>
+  <div class="chapter-grid" id="chapterGrid"></div>
+</section>
+
+<section class="section outcomes-section" id="capaian">
+  <div class="section-heading"><div><span class="eyebrow">TARGET PEMBELAJARAN</span><h2>Capaian pembelajaran</h2></div><span class="muted">Arah kompetensi setelah mempelajari modul</span></div>
+  <p class="outcomes-lead">Setelah mempelajari e-modul ini, Murid diharapkan mampu memahami konsep-konsep geografi dalam empat tema utama serta menghubungkannya dengan fenomena keruangan dan lingkungan.</p>
+  <div class="outcome-grid">
+    <article><b>01 / BIOSFER</b><h3>Memahami persebaran kehidupan</h3><p>Menjelaskan fenomena biosfer serta menganalisis faktor dan pola persebaran flora dan fauna di dunia maupun Indonesia.</p></article>
+    <article><b>02 / ANTROPOSFER</b><h3>Mengkaji dinamika penduduk</h3><p>Memahami aspek kuantitas dan kualitas penduduk, komposisi, pertumbuhan, persebaran, serta mobilitas penduduk.</p></article>
+    <article><b>03 / SUMBER DAYA</b><h3>Mengenali potensi sumber daya alam</h3><p>Mengidentifikasi penggolongan dan jenis sumber daya alam serta menjelaskan pemanfaatannya secara bijaksana.</p></article>
+    <article><b>04 / LINGKUNGAN</b><h3>Membangun kepedulian lingkungan</h3><p>Menganalisis pemanfaatan dan pelestarian lingkungan hidup serta memahami prinsip pembangunan berkelanjutan.</p></article>
+  </div>
+</section>
+<section class="learning-band" id="ruang-belajar">
+  <div><span class="eyebrow">RUANG BELAJAR</span><h2>Belajar, berlatih,<br>lalu refleksikan.</h2><p>Gunakan kuis di setiap bab untuk mengecek pemahaman. Progres yang sudah kamu tandai akan tersimpan di perangkat ini.</p></div>
+  <div class="learning-points"><div><b>01</b><span><strong>Baca konsep</strong><small>Pahami pokok bahasan dan istilah penting.</small></span></div><div><b>02</b><span><strong>Kerjakan aktivitas</strong><small>Hubungkan materi dengan fenomena sekitar.</small></span></div><div><b>03</b><span><strong>Uji pemahaman</strong><small>Jawab kuis dan lihat hasilnya langsung.</small></span></div></div>
+</section>
+<section class="section progress-section">
+  <div class="section-heading"><div><span class="eyebrow">PERKEMBANGANMU</span><h2>Jejak belajar</h2></div><span class="progress-number" id="progressText">0 dari 4 bab selesai</span></div>
+  <div class="progress-track"><div id="progressBar"></div></div>
+  <p class="muted small">Tandai bab sebagai selesai setelah kamu membaca materi dan mengerjakan kuis.</p>
+</section>
+
+<section class="section literacy-section" id="literasi">
+  <div class="section-heading"><div><span class="eyebrow">PENGAYAAN • WAWASAN GEOGRAFI</span><h2>Ruang literasi geografi</h2></div><span class="muted">Bacaan singkat untuk memperluas sudut pandang</span></div>
+  <div class="literacy-grid">
+    <article class="literacy-card"><span class="literacy-tag">BIOSFER</span><h3>Mengapa keanekaragaman hayati berbeda di setiap wilayah?</h3><p>Iklim, sejarah geologi, relief, tanah, dan keterpisahan wilayah ikut membentuk pola persebaran organisme. Peta persebaran membantu kita membaca hubungan antara kondisi alam dan kehidupan.</p><a href="bab1.html">Hubungkan dengan Bab 1 ↗</a></article>
+    <article class="literacy-card"><span class="literacy-tag">ANTROPOSFER</span><h3>Penduduk dan perubahan wajah ruang</h3><p>Pertumbuhan dan mobilitas penduduk dapat memengaruhi kebutuhan hunian, transportasi, layanan publik, serta perubahan penggunaan lahan. Karena itu, data kependudukan penting dalam perencanaan wilayah.</p><a href="bab2.html">Hubungkan dengan Bab 2 ↗</a></article>
+    <article class="literacy-card"><span class="literacy-tag">SUMBER DAYA ALAM</span><h3>Potensi alam perlu dikelola, bukan sekadar diambil</h3><p>Setiap wilayah memiliki potensi dan keterbatasan sumber daya. Pengelolaan yang baik mempertimbangkan daya pulih, dampak pemanfaatan, kebutuhan masyarakat, dan keberlanjutan.</p><a href="bab3.html">Hubungkan dengan Bab 3 ↗</a></article>
+    <article class="literacy-card"><span class="literacy-tag">LINGKUNGAN</span><h3>Membaca lanskap sebagai catatan perubahan</h3><p>Perubahan tutupan lahan, kualitas air, dan kondisi vegetasi dapat menjadi petunjuk perubahan lingkungan. Pengamatan lapangan dan peta tematik membantu menyusun gambaran yang lebih utuh.</p><a href="bab4.html">Hubungkan dengan Bab 4 ↗</a></article>
+  </div>
+  <div class="geo-fact"><b>CATATAN GEOGRAFI</b><p>Geografi tidak hanya menghafal nama tempat. Geografi mengajak kita bertanya: <em>di mana suatu fenomena terjadi, mengapa terjadi di sana, bagaimana keterkaitannya dengan wilayah lain, dan apa dampaknya bagi kehidupan?</em></p></div>
+</section>
+
+<section class="section about" id="tentang">
+  <div><span class="eyebrow">TENTANG E-MODUL</span><h2>Belajar geografi dengan membaca ruang.</h2><p class="about-kicker">GEONESA STUDY • E-Modul Digital Geografi Kelas XI SMA/MA</p></div>
+  <div>
+    <p>E-modul ini dikembangkan sebagai bahan ajar digital dengan buku <i>Geografi: Membuka Cakrawala Dunia untuk Kelas XI SMA/MA Program IPS</i> karya Bambang Utoyo (2009) sebagai acuan utama susunan materi. Struktur empat bab dipertahankan, sementara penyajiannya dikembangkan melalui navigasi digital, bacaan ringkas, aktivitas, kuis, dan pengayaan.</p>
+    <h3 class="about-subhead">Petunjuk penggunaan</h3>
+    <ol class="guide-list"><li>Pilih bab melalui daftar bab atau Peta Perjalanan Belajar.</li><li>Baca tujuan dan materi secara berurutan.</li><li>Kerjakan aktivitas untuk mengaitkan konsep dengan fenomena sekitar.</li><li>Gunakan ruang video dan bacaan pengayaan sebagai sumber belajar tambahan.</li><li>Kerjakan kuis, lalu tandai bab selesai untuk mencatat progres.</li></ol>
+    <p class="small muted">Materi inti mengikuti pokok bahasan buku sumber. Bacaan literasi dan aktivitas merupakan pengayaan yang disusun untuk memperkaya konteks belajar. Karena buku terbit tahun 2009, guru/pengguna perlu memeriksa kembali kesesuaian materi dengan dokumen K13 yang digunakan.</p>
+    <p class="source">Sumber utama: Bambang Utoyo. 2009. <i>Geografi 2: Membuka Cakrawala Dunia untuk Kelas XI SMA/MA Program IPS.</i> Jakarta: Pusat Perbukuan, Departemen Pendidikan Nasional.</p>
+  </div>
+</section>
+<section class="section team-section" id="penyusun">
+  <div class="section-heading"><div><span class="eyebrow">DI BALIK GEONESA STUDY XI</span><h2>Tim penyusun</h2></div><span class="muted">Kelompok 5 • Kelas 2025D</span></div>
+  <div class="team-heading"><div class="team-stamp"><img src="assets/logo-unesa.png" alt="Logo Universitas Negeri Surabaya"></div><div><h3>Universitas Negeri Surabaya</h3><p>E-modul digital Geografi Kelas XI</p></div></div>
+  <div class="team-grid">
+    <article><span>01</span><b>Nova Ambarlita Sahwalina</b><small>25040274137</small></article>
+    <article><span>02</span><b>Isma Nurul Afifah</b><small>25040274151</small></article>
+    <article><span>03</span><b>Alisa Eka Arianti</b><small>25040274156</small></article>
+    <article><span>04</span><b>Salva Caecari Khairunisa</b><small>25040274159</small></article>
+  </div>
+  <div class="lecturer-block"><span class="eyebrow">DOSEN PENGAMPU</span><div class="lecturer-grid"><p><b>01</b> Dr. Dian Ayu Larasati, S.Pd., M.Sc.</p><p><b>02</b> Dr. Ita Mardiani Zain, M.Kes.</p><p><b>03</b> Dr. Sri Murtini, M.Si.</p></div></div>
+</section>
+
+</main>
+<footer><span>GEONESA STUDY <small>• PETA • RUANG • LINGKUNGAN</small></span><span>E-Modul Digital Geografi Kelas XI • Kelompok 5 2025D</span></footer>
+<script src="script.js"></script>
+</body></html>
